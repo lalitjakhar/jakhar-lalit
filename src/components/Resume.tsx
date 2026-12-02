@@ -54,7 +54,7 @@ export default function Resume({ data }: ResumeProps) {
             ))}
           </ul>
           <div className="mt-6 border-t border-line pt-5">
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-subtle">
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
               Also in my toolkit
             </p>
             <ul className="mt-3 flex flex-wrap gap-2">
