@@ -10,7 +10,7 @@ import {
 
 export const SITE_NAME = "Lalit Jakhar";
 export const SITE_TITLE = "Lalit Jakhar | React & Next.js Developer in Jaipur";
-export const SITE_UPDATED = "2026-11-02";
+export const SITE_UPDATED = "2026-12-02";
 export const SITE_DESCRIPTION =
   "Lalit Jakhar is a Jaipur-based frontend engineer specializing in React, Next.js, and TypeScript. Explore selected product, corporate, and client work.";
 
@@ -344,6 +344,20 @@ export function buildStructuredDataGraph() {
           name: skill.name,
           description: skill.description,
         })),
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": `${SITE_URL}/#lit-hrms`,
+        name: "Lit HRMS",
+        url: `${SITE_URL}/#product`,
+        description:
+          "Lit HRMS is a web and Android app for attendance, leave and people operations. Employees check in, request leave and see team attendance. HR and admins manage people, approvals and reports.",
+        applicationCategory: "BusinessApplication",
+        applicationSubCategory: "Human resource management",
+        operatingSystem: "Web, Android",
+        image: [toAbsoluteImageUrl("/images/product/lit-hrms-dashboard.webp")],
+        inLanguage: "en-IN",
+        isPartOf: { "@id": websiteId },
       },
       {
         "@type": "FAQPage",
