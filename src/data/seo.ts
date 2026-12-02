@@ -12,7 +12,7 @@ export const SITE_NAME = "Lalit Jakhar";
 export const SITE_TITLE = "Lalit Jakhar | React & Next.js Developer in Jaipur";
 export const SITE_UPDATED = "2026-12-02";
 export const SITE_DESCRIPTION =
-  "Lalit Jakhar is a Jaipur-based frontend engineer specializing in React, Next.js, and TypeScript. Explore selected product, corporate, and client work.";
+  "Lalit Jakhar is a frontend engineer in Jaipur building fast React.js and Next.js websites. See his work for Kroolo, Zyneto, Cheelgadi, NDC Oman and Lit HRMS.";
 
 export const SITE_KEYWORDS = [
   "Lalit Jakhar",
@@ -108,6 +108,11 @@ export const FAQS = [
       "Selected work includes Kroolo’s AI WorkOS website, the Zyneto Global Technologies corporate site, Cheelgadi in Jaipur, and National Distribution Company in Oman. Project links and details are on this page.",
   },
   {
+    question: "What is Lit HRMS?",
+    answer:
+      "Lit HRMS is an attendance, leave and people operations app built by Lalit Jakhar. Employees check in and request leave, HR and admins manage people, approvals and reports, and it works in the browser and on Android. See the Lit HRMS section on this page at https://jakhar-lalit.vercel.app/#product.",
+  },
+  {
     question: "Which companies has Lalit Jakhar worked with?",
     answer:
       "He currently works with Kroolo and Zyneto Global Technologies. From September 2022 to February 2024 he was a Frontend Developer at GOHASHINCLUDE PVT. LTD.",
@@ -115,7 +120,7 @@ export const FAQS = [
   {
     question: "Where can I find Lalit Jakhar online?",
     answer:
-      "This portfolio is at https://lalit-jakhar.vercel.app. His LinkedIn is https://www.linkedin.com/in/lalitjakhar/ and his GitHub is https://github.com/lalitjakhar.",
+      "This portfolio is at https://jakhar-lalit.vercel.app. His LinkedIn is https://www.linkedin.com/in/lalitjakhar/ and his GitHub is https://github.com/lalitjakhar.",
   },
 ] as const;
 

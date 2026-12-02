@@ -6,26 +6,26 @@
 - Name: Lalit Jakhar
 - Role: Frontend Engineer — React, Next.js, and TypeScript
 - Location: Jaipur, Rajasthan, India
-- Website: https://lalit-jakhar.vercel.app
+- Website: https://jakhar-lalit.vercel.app
 - Current work: Kroolo and Zyneto Global Technologies
 - Earlier role: Frontend Developer at GOHASHINCLUDE PVT. LTD. (September 2022 – February 2024)
 - Education: BCA, Computer Science, Maharishi Arvind Institute of Science & Management (June 2025)
 
 ## Selected work
-- Lit HRMS: https://lalit-jakhar.vercel.app/#product. Web and Android app for attendance, leave and people operations. Employees check in and request leave; HR and admins manage people, approvals and reports. Next.js, React, TypeScript.
+- Lit HRMS: https://jakhar-lalit.vercel.app/#product. Web and Android app for attendance, leave and people operations. Employees check in and request leave; HR and admins manage people, approvals and reports. Next.js, React, TypeScript.
 - Kroolo — AI WorkOS: https://www.kroolo.com (Oct 2024 – Present). Corporate website for an AI-powered work platform. Next.js, TypeScript, Tailwind CSS, SEO.
 - Zyneto Global Technologies: https://www.zyneto.com (Feb 2024 – Present). Corporate website for technology services. React, Next.js, TypeScript, Tailwind CSS, SEO.
 - Cheelgadi — Jaipur: https://cheelgadi.com/ (Jul 2026 – Sep 2026). Website for a vegetarian restaurant, hotel, and wedding venue near Jaipur Airport. React, Next.js, TypeScript, Tailwind CSS.
 - National Distribution Company — Oman: https://ndcmuscat.com/en (Apr 2026 – Jul 2026). Corporate website presenting distribution services, products, and partner brands. Next.js, TypeScript, Tailwind CSS, SEO.
 
 ## On this page
-- Home: https://lalit-jakhar.vercel.app/#home
-- About: https://lalit-jakhar.vercel.app/#about
-- Selected work: https://lalit-jakhar.vercel.app/#portfolio
-- Experience: https://lalit-jakhar.vercel.app/#resume
-- Recommendations: https://lalit-jakhar.vercel.app/#testimonials
-- Questions: https://lalit-jakhar.vercel.app/#faq
-- Contact: https://lalit-jakhar.vercel.app/#contact
+- Home: https://jakhar-lalit.vercel.app/#home
+- About: https://jakhar-lalit.vercel.app/#about
+- Selected work: https://jakhar-lalit.vercel.app/#portfolio
+- Experience: https://jakhar-lalit.vercel.app/#resume
+- Recommendations: https://jakhar-lalit.vercel.app/#testimonials
+- Questions: https://jakhar-lalit.vercel.app/#faq
+- Contact: https://jakhar-lalit.vercel.app/#contact
 
 ## Contact
 - Email: lalit25jakhar@gmail.com
@@ -41,5 +41,5 @@
 React, Next.js, TypeScript, JavaScript, HTML5, CSS, Tailwind CSS, Material UI, Bootstrap, technical SEO, accessibility, web performance, Git
 
 ## Sitemaps
-- https://lalit-jakhar.vercel.app/sitemap.xml
-- https://lalit-jakhar.vercel.app/sitemap-images.xml
+- https://jakhar-lalit.vercel.app/sitemap.xml
+- https://jakhar-lalit.vercel.app/sitemap-images.xml

@@ -47,13 +47,13 @@ export default function Hero({ data }: HeroProps) {
             </p>
             <h1 className="mt-6 max-w-3xl text-balance text-white">
               <span className="block font-display text-display-title">
-                Thoughtful
+                Lalit Jakhar,
               </span>
               <span className="block font-display text-display-title text-accent-soft">
-                digital products,
+                React &amp; Next.js
               </span>
               <span className="block font-display text-display-title">
-                built with care.
+                frontend developer.
               </span>
             </h1>
             <p className="mt-6 max-w-xl text-pretty text-base leading-relaxed text-fog md:text-lg">

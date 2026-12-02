@@ -1,4 +1,4 @@
-export const SITE_URL = "https://lalit-jakhar.vercel.app";
+export const SITE_URL = "https://jakhar-lalit.vercel.app";
 
 export interface SiteImage {
   src: string;
