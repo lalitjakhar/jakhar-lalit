@@ -33,9 +33,9 @@ export default function About({ data }: AboutProps) {
           <div className="lg:col-span-7">
             <SectionIntro
               eyebrow="01 / A little about my approach"
-              title="Ideas to interfaces."
+              title="Ideas to interfaces, built in Jaipur."
               headingId="about-heading"
-              description="Frontend engineering with the product, the design, and the people using it in mind."
+              description="Lalit Jakhar is a frontend engineer in Jaipur, Rajasthan, building React.js and Next.js websites and product interfaces for teams and clients."
             />
             <div className="max-w-2xl space-y-5 text-base leading-relaxed text-muted md:text-lg">
               <p>{bio}</p>
