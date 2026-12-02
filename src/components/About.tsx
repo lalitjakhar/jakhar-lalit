@@ -46,6 +46,10 @@ export default function About({ data }: AboutProps) {
                 See the{" "}
                 <a className="font-medium text-ink underline decoration-ink/20 underline-offset-4 hover:decoration-accent" href="#portfolio">
                   selected work
+                </a>
+                , the{" "}
+                <a className="font-medium text-ink underline decoration-ink/20 underline-offset-4 hover:decoration-accent" href="#product">
+                  Lit HRMS product
                 </a>{" "}
                 or the{" "}
                 <a className="font-medium text-ink underline decoration-ink/20 underline-offset-4 hover:decoration-accent" href="#resume">
@@ -111,7 +115,7 @@ export default function About({ data }: AboutProps) {
         <dl className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
           {details.map((item) => (
             <div key={item.label} className="bg-surface p-5">
-              <dt className="font-mono text-[11px] uppercase tracking-[0.16em] text-subtle">{item.label}</dt>
+              <dt className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted">{item.label}</dt>
               <dd className="mt-2 text-sm font-medium text-ink md:text-base">
                 {item.href ? (
                   <a

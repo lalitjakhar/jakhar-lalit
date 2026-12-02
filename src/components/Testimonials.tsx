@@ -30,7 +30,7 @@ export default function Testimonials({ data }: TestimonialsProps) {
             >
               <div className="flex items-center justify-between">
                 <Quote size={19} className="text-accent-deep" aria-hidden="true" />
-                <span className="font-mono text-[11px] tracking-[0.14em] text-subtle">
+                <span className="font-mono text-[11px] tracking-[0.14em] text-muted">
                   {String(index + 1).padStart(2, "0")}
                 </span>
               </div>
@@ -39,7 +39,7 @@ export default function Testimonials({ data }: TestimonialsProps) {
                   {testimonial.text}
                 </p>
               </blockquote>
-              <figcaption className="mt-6 border-t border-line pt-4 font-mono text-[10px] uppercase tracking-[0.16em] text-subtle">
+              <figcaption className="mt-6 border-t border-line pt-4 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
                 Colleague feedback
               </figcaption>
             </figure>
