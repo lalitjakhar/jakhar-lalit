@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Resume from "@/components/Resume";
 import Portfolio from "@/components/Portfolio";
+import ProductShowcase from "@/components/ProductShowcase";
 import Testimonials from "@/components/Testimonials";
 import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
@@ -25,6 +26,7 @@ export default function Home() {
         <Hero data={data.main} />
         <About data={data.main} />
         <Portfolio />
+        <ProductShowcase />
         <Resume data={data.resume} />
         <Testimonials data={data.testimonials} />
         <Faq />

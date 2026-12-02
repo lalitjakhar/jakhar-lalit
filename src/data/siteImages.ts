@@ -166,10 +166,37 @@ export const ogImage: SiteImage = {
   height: 630,
 };
 
+export const productImages: SiteImage[] = [
+  {
+    src: "/images/product/lit-hrms-dashboard.webp",
+    alt: "Lit HRMS employee dashboard showing clock-in, monthly attendance and hours worked",
+    title: "Lit HRMS - Employee Dashboard",
+    caption: "Lit HRMS employee dashboard for clock-in, monthly attendance and hours worked.",
+    width: 1600,
+    height: 726,
+  },
+  {
+    src: "/images/product/lit-hrms-team-attendance.webp",
+    alt: "Lit HRMS team attendance table listing employees with present, late and not checked-in status",
+    title: "Lit HRMS - Team Attendance",
+    caption: "Lit HRMS team attendance view showing present, late, on leave and absent employees.",
+    width: 1600,
+    height: 730,
+  },
+  {
+    src: "/images/product/lit-hrms-reports.webp",
+    alt: "Lit HRMS reports with attendance rate, late arrivals, absences and daily attendance chart",
+    title: "Lit HRMS - Reports",
+    caption: "Lit HRMS reports with attendance rate, late arrivals, absences and a daily attendance chart.",
+    width: 1600,
+    height: 729,
+  },
+];
+
 export function toAbsoluteImageUrl(path: string): string {
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
 export function getAllIndexableImages(): SiteImage[] {
-  return [...profileImages, ...aboutGalleryImages, ...portfolioImages, ogImage];
+  return [...profileImages, ...aboutGalleryImages, ...portfolioImages, ogImage, ...productImages];
 }

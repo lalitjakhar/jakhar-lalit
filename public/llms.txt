@@ -12,6 +12,7 @@
 - Education: BCA, Computer Science, Maharishi Arvind Institute of Science & Management (June 2025)
 
 ## Selected work
+- Lit HRMS: https://lalit-jakhar.vercel.app/#product. Web and Android app for attendance, leave and people operations. Employees check in and request leave; HR and admins manage people, approvals and reports. Next.js, React, TypeScript.
 - Kroolo — AI WorkOS: https://www.kroolo.com (Oct 2024 – Present). Corporate website for an AI-powered work platform. Next.js, TypeScript, Tailwind CSS, SEO.
 - Zyneto Global Technologies: https://www.zyneto.com (Feb 2024 – Present). Corporate website for technology services. React, Next.js, TypeScript, Tailwind CSS, SEO.
 - Cheelgadi — Jaipur: https://cheelgadi.com/ (Jul 2026 – Sep 2026). Website for a vegetarian restaurant, hotel, and wedding venue near Jaipur Airport. React, Next.js, TypeScript, Tailwind CSS.

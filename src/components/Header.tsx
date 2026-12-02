@@ -11,7 +11,7 @@ const navItems = [
   { id: "contact", label: "Contact", href: "#contact" },
 ];
 
-const sections = ["home", "about", "portfolio", "resume", "testimonials", "faq", "contact"];
+const sections = ["home", "about", "portfolio", "product", "resume", "testimonials", "faq", "contact"];
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
