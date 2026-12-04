@@ -49,7 +49,7 @@ export default function About({ data }: AboutProps) {
                 </a>
                 , the{" "}
                 <a className="font-medium text-ink underline decoration-ink/20 underline-offset-4 hover:decoration-accent" href="#product">
-                  Lit HRMS product
+                  Shiftfield product
                 </a>{" "}
                 or the{" "}
                 <a className="font-medium text-ink underline decoration-ink/20 underline-offset-4 hover:decoration-accent" href="#resume">

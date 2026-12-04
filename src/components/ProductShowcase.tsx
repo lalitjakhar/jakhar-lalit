@@ -3,27 +3,27 @@ import SeoImage from "@/components/SeoImage";
 
 const shots = [
   {
-    src: "/images/product/lit-hrms-dashboard.webp",
-    alt: "Lit HRMS employee dashboard showing clock-in, monthly attendance and hours worked",
-    title: "Lit HRMS - Employee Dashboard",
+    src: "/images/product/shiftfield-dashboard.webp",
+    alt: "Shiftfield employee dashboard showing clock-in, monthly attendance and hours worked",
+    title: "Shiftfield - Employee Dashboard",
     width: 1600,
     height: 726,
     label: "Employee dashboard",
     caption: "Clock in and out, track monthly attendance and see hours worked for the last seven days.",
   },
   {
-    src: "/images/product/lit-hrms-team-attendance.webp",
-    alt: "Lit HRMS team attendance table listing employees with present, late and not checked-in status",
-    title: "Lit HRMS - Team Attendance",
+    src: "/images/product/shiftfield-team-attendance.webp",
+    alt: "Shiftfield team attendance table listing employees with present, late and not checked-in status",
+    title: "Shiftfield - Team Attendance",
     width: 1600,
     height: 730,
     label: "Team attendance",
     caption: "See who is present, late, on leave or absent for any day, filtered by department.",
   },
   {
-    src: "/images/product/lit-hrms-reports.webp",
-    alt: "Lit HRMS reports with attendance rate, late arrivals, absences and daily attendance chart",
-    title: "Lit HRMS - Reports",
+    src: "/images/product/shiftfield-reports.webp",
+    alt: "Shiftfield reports with attendance rate, late arrivals, absences and daily attendance chart",
+    title: "Shiftfield - Reports",
     width: 1600,
     height: 729,
     label: "Reports",
@@ -50,7 +50,7 @@ export default function ProductShowcase() {
       <div className="shell">
         <SectionIntro
           eyebrow="Product"
-          title="Lit HRMS"
+          title="Shiftfield"
           headingId="product-heading"
           description="A web and Android app for attendance, leave and people operations. Employees check in and request leave. HR and admins manage people, approvals and reports."
         />
