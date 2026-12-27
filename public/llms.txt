@@ -1,45 +1,18 @@
-# Lalit Jakhar — Frontend Developer
+# Lalit Jakhar, frontend case studies
 
-> Lalit Jakhar is a Jaipur-based frontend engineer specializing in React, Next.js, and TypeScript. He builds responsive digital experiences for product teams and clients.
+> Five case studies by Lalit Jakhar, a frontend engineer in Jaipur, India. Each one explains how a live website or app is organised and built with React and Next.js.
+
+## Case studies
+- Kroolo, AI WorkOS website: https://jakhar-lalit.vercel.app/work/kroolo
+- Zyneto, software company website: https://jakhar-lalit.vercel.app/work/zyneto
+- Cheelgadi, restaurant, hotel and wedding venue: https://jakhar-lalit.vercel.app/work/cheelgadi
+- NDC Oman, food and FMCG distributor: https://jakhar-lalit.vercel.app/work/ndc-oman
+- Shiftfield, attendance and HR app: https://jakhar-lalit.vercel.app/work/shiftfield
 
 ## About
-- Name: Lalit Jakhar
-- Role: Frontend Engineer — React, Next.js, and TypeScript
-- Location: Jaipur, Rajasthan, India
-- Website: https://jakhar-lalit.vercel.app
-- Current work: Kroolo and Zyneto Global Technologies
-- Earlier role: Frontend Developer at GOHASHINCLUDE PVT. LTD. (September 2022 – February 2024)
-- Education: BCA, Computer Science, Maharishi Arvind Institute of Science & Management (June 2025)
+- About Lalit Jakhar: https://jakhar-lalit.vercel.app/about
+- Contact: https://jakhar-lalit.vercel.app/contact
 
-## Selected work
-- Shiftfield: https://jakhar-lalit.vercel.app/#product. Web and Android app for attendance, leave and people operations. Employees check in and request leave; HR and admins manage people, approvals and reports. Next.js, React, TypeScript.
-- Kroolo — AI WorkOS: https://www.kroolo.com (Oct 2024 – Present). Corporate website for an AI-powered work platform. Next.js, TypeScript, Tailwind CSS, SEO.
-- Zyneto Global Technologies: https://www.zyneto.com (Feb 2024 – Present). Corporate website for technology services. React, Next.js, TypeScript, Tailwind CSS, SEO.
-- Cheelgadi — Jaipur: https://cheelgadi.com/ (Jul 2026 – Sep 2026). Website for a vegetarian restaurant, hotel, and wedding venue near Jaipur Airport. React, Next.js, TypeScript, Tailwind CSS.
-- National Distribution Company — Oman: https://ndcmuscat.com/en (Apr 2026 – Jul 2026). Corporate website presenting distribution services, products, and partner brands. Next.js, TypeScript, Tailwind CSS, SEO.
-
-## On this page
-- Home: https://jakhar-lalit.vercel.app/#home
-- About: https://jakhar-lalit.vercel.app/#about
-- Selected work: https://jakhar-lalit.vercel.app/#portfolio
-- Experience: https://jakhar-lalit.vercel.app/#resume
-- Recommendations: https://jakhar-lalit.vercel.app/#testimonials
-- Questions: https://jakhar-lalit.vercel.app/#faq
-- Contact: https://jakhar-lalit.vercel.app/#contact
-
-## Contact
-- Email: lalit25jakhar@gmail.com
-- Phone: +91 8690843263
-- LinkedIn: https://www.linkedin.com/in/lalitjakhar/
-- GitHub: https://github.com/lalitjakhar
-- Instagram: https://www.instagram.com/lalitjakhar_/
-- X: https://x.com/lalit_jakhar25
-- YouTube: https://www.youtube.com/@lalit_jakhar_25
-- Facebook: https://www.facebook.com/lalit.choudhary25
-
-## Skills
-React, Next.js, TypeScript, JavaScript, HTML5, CSS, Tailwind CSS, Material UI, Bootstrap, technical SEO, accessibility, web performance, Git
-
-## Sitemaps
-- https://jakhar-lalit.vercel.app/sitemap.xml
-- https://jakhar-lalit.vercel.app/sitemap-images.xml
+## Related sites
+- Main site: https://lalit-kumar-jakhar.vercel.app
+- Hire Lalit Jakhar: https://lalit-jakhar.vercel.app

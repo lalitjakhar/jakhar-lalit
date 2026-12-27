@@ -1,23 +1,20 @@
 import type { MetadataRoute } from "next";
-import { SITE_UPDATED } from "@/data/seo";
-import {
-  SITE_URL,
-  getAllIndexableImages,
-  toAbsoluteImageUrl,
-} from "@/data/siteImages";
+import { casePath, CASES } from "@/data/cases";
+import { absoluteUrl, PORTRAIT, SITE_UPDATED, SITE_URL } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const images = getAllIndexableImages().map((image) =>
-    toAbsoluteImageUrl(image.src)
-  );
-
   return [
-    {
-      url: SITE_URL,
+    { url: SITE_URL, lastModified: SITE_UPDATED },
+    ...CASES.map((study) => ({
+      url: absoluteUrl(casePath(study)),
       lastModified: SITE_UPDATED,
-      changeFrequency: "monthly",
-      priority: 1,
-      images,
+      images: study.images.map((image) => absoluteUrl(image.src)),
+    })),
+    {
+      url: absoluteUrl("/about"),
+      lastModified: SITE_UPDATED,
+      images: [absoluteUrl(PORTRAIT.src)],
     },
+    { url: absoluteUrl("/contact"), lastModified: SITE_UPDATED },
   ];
 }
