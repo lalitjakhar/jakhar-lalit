@@ -1,46 +1,19 @@
 @import "tailwindcss";
 
-@theme {
-  --color-paper: #faf7f2;
-  --color-ink: #261c1d;
-  --color-muted: #655759;
-  --color-subtle: #807274;
-  --color-line: #e9ded9;
-  --color-accent: #b8323b;
-  --color-accent-hover: #9f2832;
-  --color-accent-soft: #f7dedb;
-  --color-accent-deep: #92232d;
-  --color-surface: #f2e9e5;
-  --color-elevated: #fffdfa;
-  --color-hero: #211619;
-  --color-night: #302126;
-  --color-night-raised: #412d33;
-  --color-fog: #ead9d7;
-  --color-fog-dim: #c6acab;
-  --color-blush: #f3e8e7;
-  --color-blush-deep: #eadddb;
-
-  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
-  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
-
-  --text-display-title: clamp(2.75rem, 5vw, 4.5rem);
-  --text-display-title--line-height: 1.02;
-  --text-display-title--letter-spacing: -0.055em;
-  --text-section: clamp(2rem, 3.8vw, 3rem);
-  --text-section--line-height: 1.08;
-  --text-section--letter-spacing: -0.045em;
-  --text-subsection: clamp(1.375rem, 2.5vw, 1.75rem);
-  --text-subsection--line-height: 1.2;
-  --text-subsection--letter-spacing: -0.035em;
-  --text-project-title: clamp(1.25rem, 2vw, 1.625rem);
-  --text-project-title--line-height: 1.2;
-  --text-project-title--letter-spacing: -0.03em;
-}
-
+/* Jaipur's observatory: lime-washed dials, graduated scales, one bright shadow line. */
 :root {
-  --paper: #faf7f2;
-  --ink: #261c1d;
-  --accent: #b8323b;
+  --deep: #0d3b35;
+  --deeper: #082823;
+  --lime: #eaf1ea;
+  --wash: #d3e2d8;
+  --ink: #0b2a25;
+  --muted: #47635c;
+  --line: #a9c1b6;
+  --hand: #ff5a36;
+  --hand-dark: #b8300f;
+  --display: var(--font-hepta), Georgia, serif;
+  --body: var(--font-hanken), system-ui, sans-serif;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
   color-scheme: light;
 }
 
@@ -49,63 +22,687 @@ html {
 }
 
 body {
-  background: var(--paper);
+  background: var(--lime);
   color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: var(--accent);
-  color: #ffffff;
+  background: var(--hand);
+  color: var(--ink);
 }
 
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible {
-  outline: 2px solid var(--accent);
+:where(a, button, input, textarea):focus-visible {
+  outline: 3px solid var(--hand-dark);
   outline-offset: 3px;
 }
 
-summary::-webkit-details-marker {
-  display: none;
+:where(.sky, .top, .case__head, .end) :focus-visible {
+  outline-color: var(--hand);
 }
 
-summary {
-  list-style: none;
+.wrap {
+  display: block;
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
 }
 
-.hero-grid {
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  text-wrap: balance;
+}
+
+h1 {
+  font-weight: 300;
+  font-size: clamp(2.5rem, 5.6vw, 4.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.skip {
+  position: fixed;
+  left: 1rem;
+  top: -5rem;
+  z-index: 60;
+  background: var(--lime);
+  color: var(--ink);
+  padding: 0.75rem 1.25rem;
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+.press {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.6rem 1.4rem;
+  background: var(--hand);
+  color: var(--deeper);
+  font-weight: 650;
+  transition: background-color 0.15s;
+}
+
+.press:hover {
+  background: #ff8265;
+}
+
+.press:disabled {
+  opacity: 0.6;
+}
+
+/* Header */
+.top {
   position: relative;
-  isolation: isolate;
-  background-color: #211619;
-  background:
-    radial-gradient(ellipse at 86% 20%, rgba(184, 50, 59, 0.28), transparent 34%),
-    radial-gradient(ellipse at 10% 82%, rgba(131, 53, 65, 0.22), transparent 36%),
-    #211619;
+  margin-bottom: -1px;
+  background: var(--deep);
+  color: var(--lime);
 }
 
-.hero-grid::before {
+.top__in {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0 2rem;
+  padding-block: 0.9rem;
+}
+
+.top__name {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  padding-block: 0.5rem;
+}
+
+.top ul {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.top nav a {
+  display: block;
+  padding-block: 0.6rem;
+}
+
+.top a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--hand);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+
+/* Hero: text sits inside the bowl of the dial, on either side of its wall */
+.sky {
+  background: var(--deep);
+  color: var(--lime);
+  overflow: hidden;
+}
+
+.sky__in {
+  position: relative;
+  max-width: 85rem;
+  margin-inline: auto;
+  aspect-ratio: 1360 / 790;
+  container-type: inline-size;
+}
+
+.sky h1 {
+  position: absolute;
+  z-index: 1;
+  right: 54%;
+  top: 14%;
+  text-align: right;
+  font-weight: 200;
+  font-size: 8.2cqw;
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+.sky h1 span {
+  display: block;
+  margin-top: 0.9em;
+  font-family: var(--body);
+  font-weight: 500;
+  font-size: max(1.125rem, 1.7cqw);
+  letter-spacing: 0;
+}
+
+.sky__say {
+  position: absolute;
+  z-index: 1;
+  left: 54%;
+  top: 16%;
+  width: 30%;
+}
+
+.sky__say p {
+  font-size: max(1.0625rem, 1.55cqw);
+  line-height: 1.5;
+  margin-bottom: 1.5em;
+}
+
+.dial {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+}
+
+.dial__band {
+  fill: var(--lime);
+}
+
+.dial__shadow {
+  fill: #7fa396;
+}
+
+.dial__ticks path {
+  stroke: var(--deep);
+  stroke-width: 1.5;
+}
+
+.dial__hours text {
+  fill: var(--lime);
+  font-family: var(--display);
+  font-size: 22px;
+}
+
+.dial__wall {
+  fill: var(--lime);
+}
+
+.dial__steps path {
+  stroke: #7fa396;
+  stroke-width: 3;
+}
+
+.dial__hand {
+  stroke: var(--hand);
+  stroke-width: 7;
+}
+
+.dial__star {
+  fill: var(--lime);
+}
+
+.now {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.9rem;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.now__time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: #ff8a6e;
+}
+
+/* The index, with every project on the same ruler */
+.index {
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+.index h2 {
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.entry {
+  position: relative;
+  display: grid;
+  gap: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  padding-block: clamp(1.75rem, 3vw, 2.5rem);
+  border-top: 1px solid var(--line);
+}
+
+.entry img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  background: var(--wash);
+}
+
+.entry h3 {
+  font-weight: 300;
+  font-size: clamp(2.25rem, 4.6vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.entry h3 a::after {
   content: "";
   position: absolute;
   inset: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(to right, rgba(247, 222, 219, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(247, 222, 219, 0.045) 1px, transparent 1px);
-  background-size: 80px 80px;
-  mask-image: radial-gradient(ellipse at 72% 18%, black 8%, transparent 72%);
 }
 
-@layer components {
-  .shell {
-    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+.entry:hover h3 a {
+  text-decoration: underline;
+  text-decoration-color: var(--hand);
+  text-decoration-thickness: 4px;
+  text-underline-offset: 0.16em;
+}
+
+.entry h3 a:focus-visible {
+  outline: none;
+}
+
+.entry:focus-within {
+  outline: 3px solid var(--hand-dark);
+  outline-offset: 0.5rem;
+}
+
+.entry__kind {
+  margin: 0.6rem 0 0.4rem;
+  font-weight: 650;
+}
+
+.scale {
+  margin-top: 0.6rem;
+}
+
+.scale__ruler {
+  position: relative;
+  height: 2rem;
+  background:
+    repeating-linear-gradient(90deg, var(--ink) 0 1.5px, transparent 1.5px calc(100% / 3)) 0 100% / 100% 100%,
+    repeating-linear-gradient(90deg, var(--muted) 0 1px, transparent 1px calc(100% / 36)) 0 100% / 100% 0.6rem;
+  background-repeat: no-repeat;
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.scale__run {
+  position: absolute;
+  top: 0.35rem;
+  height: 0.75rem;
+  min-width: 0.4rem;
+  background: var(--hand);
+}
+
+.scale__years {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* Case study */
+.case__head {
+  background: var(--deep);
+  color: var(--lime);
+  padding-block: clamp(2rem, 5vw, 4rem) clamp(8rem, 20vw, 17rem);
+}
+
+.crumbs {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.crumbs a {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.crumbs span::before {
+  content: "/";
+  margin-right: 0.75rem;
+}
+
+.case h1 {
+  max-width: 20ch;
+}
+
+.case__intro {
+  max-width: 44rem;
+  margin-top: 1.75rem;
+  font-size: clamp(1.15rem, 1.7vw, 1.35rem);
+  line-height: 1.55;
+}
+
+.case__cover {
+  margin-top: calc(-1 * clamp(6rem, 17vw, 14.5rem));
+}
+
+.case__cover img,
+.story figure img {
+  width: 100%;
+  height: auto;
+  background: var(--wash);
+}
+
+.case__body {
+  display: grid;
+  gap: 3rem clamp(2.5rem, 7vw, 7rem);
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.facts dl {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.facts dt {
+  color: var(--muted);
+}
+
+.facts dd {
+  font-weight: 600;
+}
+
+.facts a,
+.story a,
+.me__text a,
+.write a:not(.press) {
+  color: var(--hand-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.facts a {
+  display: inline-block;
+  padding-block: 0.4rem;
+}
+
+.scale__years span {
+  font-weight: 400;
+}
+
+.story {
+  display: grid;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+
+.story section p {
+  max-width: 42rem;
+  margin-top: 1rem;
+}
+
+.story figcaption {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.parts {
+  margin-top: 1.5rem;
+  max-width: 48rem;
+}
+
+.parts > div {
+  display: grid;
+  gap: 0.25rem 2rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.parts dt {
+  font-weight: 700;
+}
+
+.onward {
+  display: block;
+  background: var(--wash);
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+
+.onward b {
+  display: block;
+  font-family: var(--display);
+  font-weight: 200;
+  font-size: clamp(3rem, 9vw, 7.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+
+.onward:hover b {
+  text-decoration: underline;
+  text-decoration-color: var(--hand);
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.12em;
+}
+
+.onward:focus-visible {
+  outline-offset: -6px;
+}
+
+/* About */
+.me {
+  display: grid;
+  gap: 2.5rem clamp(2.5rem, 7vw, 7rem);
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.me img {
+  width: 100%;
+  max-width: 24rem;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+}
+
+.me__lead {
+  margin-block: 1.75rem 1.25rem;
+  max-width: 38rem;
+  font-size: clamp(1.2rem, 1.9vw, 1.45rem);
+  line-height: 1.5;
+}
+
+.me__text p {
+  max-width: 38rem;
+}
+
+.band {
+  background: var(--wash);
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+
+.band .parts > div {
+  border-color: #8fae9f;
+}
+
+.band__in {
+  display: grid;
+  gap: 1rem 4rem;
+}
+
+.roles {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+
+.roles ul {
+  margin-top: 2rem;
+}
+
+.roles li {
+  display: grid;
+  gap: 0.1rem 2rem;
+  padding-block: 1.1rem;
+  border-top: 1px solid var(--line);
+}
+
+/* Contact and not found */
+.write {
+  display: grid;
+  gap: 3rem clamp(2.5rem, 7vw, 7rem);
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.write a:not(.press) {
+  display: inline-block;
+  padding-block: 0.4rem;
+}
+
+.form {
+  display: grid;
+  gap: 1.4rem;
+  justify-items: start;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+  width: 100%;
+}
+
+.field label {
+  font-weight: 650;
+}
+
+.field__input {
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0.7rem 0.9rem;
+  background: #fbfdfb;
+  border: 1.5px solid #5d7a71;
+  resize: vertical;
+}
+
+.form__status {
+  min-height: 1.7em;
+  font-weight: 600;
+}
+
+.form__status[data-state="error"] {
+  color: var(--hand-dark);
+}
+
+/* Footer */
+.end {
+  background: var(--deeper);
+  color: var(--lime);
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.end__ask {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: clamp(1.75rem, 3.6vw, 3rem);
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+.end a {
+  display: inline-block;
+  padding-block: 0.35rem;
+}
+
+.end a:hover,
+.end__ask a {
+  text-decoration: underline;
+  text-decoration-color: var(--hand);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+.end__cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+@media (min-width: 40rem) {
+  .parts > div {
+    grid-template-columns: 13rem 1fr;
   }
 
-  .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-accent-hover;
+  .roles li {
+    grid-template-columns: 13rem 1fr 14rem;
+  }
+}
+
+@media (min-width: 60rem) {
+  .entry {
+    grid-template-columns: 17rem minmax(0, 1fr) 18rem;
+    align-items: center;
   }
 
-  .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-elevated px-5 py-3 text-sm font-medium text-ink transition hover:border-accent/60 hover:bg-surface;
+  .case__body {
+    grid-template-columns: 17rem minmax(0, 1fr);
+  }
+
+  .facts {
+    position: sticky;
+    top: 2rem;
+    align-self: start;
+  }
+
+  .me {
+    grid-template-columns: minmax(0, 1fr) 24rem;
+    align-items: center;
+  }
+
+  .band__in {
+    grid-template-columns: 17rem minmax(0, 1fr);
+  }
+
+  .write {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* Below this the bowl is too small to hold text, so the dial sits under it */
+@media (max-width: 56.24rem) {
+  .sky__in {
+    aspect-ratio: auto;
+    padding: 1.5rem var(--gutter) 1.25rem;
+  }
+
+  .sky h1,
+  .sky__say,
+  .dial,
+  .now {
+    position: static;
+    width: auto;
+    text-align: left;
+  }
+
+  .sky h1 {
+    font-size: clamp(4rem, 19cqw, 8rem);
+  }
+
+  .sky h1 span {
+    margin-top: 1rem;
+  }
+
+  .sky__say {
+    margin-block: 1.25rem 2rem;
+    max-width: 34rem;
+  }
+
+  .dial {
+    width: calc(100% + 1.5rem);
+    max-width: none;
+    margin-inline: -0.75rem;
+  }
+
+  .dial__hours text {
+    font-size: 40px;
+  }
+
+  .now {
+    margin-top: 1rem;
+    flex-wrap: wrap;
   }
 }
 
@@ -117,9 +714,6 @@ summary {
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
+    transition: none !important;
   }
 }

@@ -1,15 +1,19 @@
 {
   "short_name": "Lalit Jakhar",
-  "name": "Lalit Jakhar | Frontend Developer",
-  "description": "Portfolio of Lalit Jakhar, a Jaipur-based frontend developer building fast, accessible React and Next.js experiences.",
+  "name": "Lalit Jakhar Case Studies",
+  "description": "Frontend case studies by Lalit Jakhar in React and Next.js.",
   "lang": "en-IN",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "theme_color": "#211619",
-  "background_color": "#faf7f2",
-  "categories": ["business", "productivity", "portfolio"],
+  "theme_color": "#0d3b35",
+  "background_color": "#eaf1ea",
+  "categories": [
+    "business",
+    "productivity",
+    "portfolio"
+  ],
   "icons": [
     {
       "src": "/favicon.ico",
