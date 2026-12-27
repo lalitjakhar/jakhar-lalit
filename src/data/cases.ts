@@ -311,6 +311,90 @@ export const CASES: CaseStudy[] = [
       },
     ],
   },
+  {
+    slug: "raftaar",
+    name: "Raftaar",
+    kind: "3D driving game for the browser",
+    line: "My own game: five supercars and one open map of India, with nothing to install.",
+    title: "Raftaar Case Study: A 3D Driving Game in Three.js",
+    description:
+      "How Lalit Jakhar built Raftaar, an open-world driving game set in India that runs in the browser: car physics, drifting, traffic and weather in Three.js.",
+    heading: "Raftaar: an open road in India, inside a browser tab",
+    role: "Designer and developer",
+    period: "Dec 2026, live now",
+    from: [2026, 12],
+    stack: ["Three.js", "WebGL 2", "JavaScript", "Web Audio", "Vite"],
+    url: "https://raftaar-car.vercel.app/",
+    host: "raftaar-car.vercel.app",
+    intro:
+      "Raftaar is Hindi for speed. It is a driving game set in India: a coastal expressway, a mountain road, a city and farmland on one map. It opens from a link on a computer and plays with a keyboard or a gamepad.",
+    sections: [
+      {
+        heading: "One key has to feel right",
+        text: [
+          "The game is built around the drift. Turn in, tap Space, stay on the throttle. If that does not feel good, nothing else matters.",
+          "So each wheel has its own suspension and tyre grip, calculated 240 times a second. The handbrake breaks the rear tyres loose, steering sets the angle and the throttle holds it. Slides and near misses link into one score, and a crash loses whatever is not banked.",
+        ],
+      },
+      {
+        heading: "A map that is recognisably India",
+        text: [
+          "Traffic keeps left, and it includes auto-rickshaws, buses and painted trucks. Bougainvillea grows along the expressway, and the mountain road has black and yellow barriers.",
+          "The roads are described as data and the land is shaped around them. The same data draws the minimap in the game and the road map on the website, so they cannot disagree.",
+        ],
+      },
+      {
+        heading: "Keeping it light enough for a link",
+        text: [
+          "The first visit downloads about 14 MB. The car bodies are generated from curves in code, and every sound, from engines to rain, is synthesised in the browser, so there are no car models or audio files to fetch.",
+          "The game watches its own frame rate and adjusts the resolution to hold about 60 frames a second. Older graphics cards also have a low quality setting.",
+        ],
+      },
+      {
+        heading: "A website that explains the game",
+        text: [
+          "The front page shows the roads, cars, runs and controls before anyone presses Play. Every picture and clip on it was recorded in the game. Phones get a button that sends the link to a computer, because the game has no touch controls.",
+        ],
+      },
+    ],
+    partsHeading: "What is in the game",
+    parts: [
+      { name: "Roads", text: "A 17 km coastal loop, 6.6 km of mountain hairpins, a city grid and a village road." },
+      { name: "Cars", text: "Five fictional cars, each with its own engine, weight and driven wheels." },
+      { name: "Runs", text: "Seven, from free roam to drift challenges, time trials and a race through traffic." },
+      { name: "Day and weather", text: "Morning fog to night, clear skies to rain, changing as you drive or set by hand." },
+    ],
+    images: [
+      {
+        src: "/images/work/raftaar-website.webp",
+        alt: "Raftaar homepage with an orange supercar drifting on a mountain road and a Play now button",
+        title: "Raftaar website homepage",
+        width: 1400,
+        height: 875,
+      },
+      {
+        src: "/images/work/raftaar-gameplay.webp",
+        alt: "Raftaar in play at 204 km/h on the expressway, with minimap, speed and a near miss score",
+        title: "Raftaar gameplay on the Samudra Expressway",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/images/work/raftaar-drift.webp",
+        alt: "Red supercar sliding through a hairpin with tyre smoke in Raftaar",
+        title: "A drift on Meghdoot Ghat in Raftaar",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/images/work/raftaar-bridge-dusk.webp",
+        alt: "Cable-stayed bridge over the sea at dusk with city lights in Raftaar",
+        title: "The coastal bridge at dusk in Raftaar",
+        width: 1600,
+        height: 900,
+      },
+    ],
+  },
 ];
 
 export function casePath(study: CaseStudy): string {

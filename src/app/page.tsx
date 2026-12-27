@@ -41,7 +41,7 @@ export default function Home() {
 
       <section id="portfolio" className="index" aria-labelledby="index-title">
         <div className="wrap">
-          <h2 id="index-title">Five projects, measured on one scale</h2>
+          <h2 id="index-title">Six projects, measured on one scale</h2>
           <ol>
             {CASES.map((study) => (
               <li key={study.slug} className="entry">
