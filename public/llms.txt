@@ -1,6 +1,6 @@
 # Lalit Jakhar, frontend case studies
 
-> Five case studies by Lalit Jakhar, a frontend engineer in Jaipur, India. Each one explains how a live website or app is organised and built with React and Next.js.
+> Six case studies by Lalit Jakhar, a frontend engineer in Jaipur, India. Each one explains how a live website, app or game is organised and built, mostly with React and Next.js.
 
 ## Case studies
 - Kroolo, AI WorkOS website: https://jakhar-lalit.vercel.app/work/kroolo
@@ -8,6 +8,7 @@
 - Cheelgadi, restaurant, hotel and wedding venue: https://jakhar-lalit.vercel.app/work/cheelgadi
 - NDC Oman, food and FMCG distributor: https://jakhar-lalit.vercel.app/work/ndc-oman
 - Shiftfield, attendance and HR app: https://jakhar-lalit.vercel.app/work/shiftfield
+- Raftaar, 3D driving game for the browser: https://jakhar-lalit.vercel.app/work/raftaar
 
 ## About
 - About Lalit Jakhar: https://jakhar-lalit.vercel.app/about

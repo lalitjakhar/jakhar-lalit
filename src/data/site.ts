@@ -6,7 +6,7 @@ export const SITE_UPDATED = "2026-12-27";
 export const SITE_NAME = "Lalit Jakhar Case Studies";
 export const SITE_TITLE = "Frontend Case Studies in React & Next.js | Lalit Jakhar";
 export const SITE_DESCRIPTION =
-  "Five frontend case studies by Lalit Jakhar: how the Kroolo, Zyneto, Cheelgadi, NDC Oman and Shiftfield interfaces are organised and built with Next.js.";
+  "Six case studies by Lalit Jakhar: how the Kroolo, Zyneto, Cheelgadi, NDC Oman and Shiftfield interfaces and the game Raftaar are organised and built.";
 
 export const PERSON = {
   name: "Lalit Jakhar",
